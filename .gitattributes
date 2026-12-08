@@ -1,0 +1,29 @@
+# Line endings for this project. `.editorconfig` declares end_of_line = lf, every
+# script here writes LF, and this normalizes it into the index on every platform.
+#
+# A nested file adds to the rules above it rather than replacing them, so this repeats
+# the trunk's policy deliberately: the project is checked out on its own during
+# development, and its rules must hold when it is.
+* text=auto eol=lf
+
+# cmd.exe reads a .bat or .cmd a line at a time from disk, and with LF endings a
+# multi-line block or a goto label mis-parses. PowerShell is not listed: pwsh reads LF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# The artifacts a template pair is made of. Text, and diffed as text, so a round trip
+# failure reads as a diff rather than as a binary blob.
+*.tmpl text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
+*.dic text eol=lf
+
+# Documents a run produces or reads that are not text.
+*.pdf binary
+# A Sphinx object inventory, objects.inv, is compressed with zlib.
+*.inv binary
+*.png binary
+*.jpg binary
+*.ico binary
+*.xlsx binary
+*.zip binary

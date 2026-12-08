@@ -1,0 +1,31 @@
+# research
+.claude/
+.config/
+.cspell/
+.vscode/
+.venv/
+.oss315/
+data/
+demo/
+doc/
+init/
+/test/
+.editorconfig
+CLAUDE.md
+py.typed
+ruff.toml
+
+# Common
+Thumbs.db
+.DS_Store
+__pycache__/
+.ruff_cache/
+.nox/
+*.egg-info/
+.pytest_cache/
+# pytest --cov run
+.coverage
+build/
+dist/
+# saved web pages: they hold the account name and email of the browser that saved them
+*.mhtml
